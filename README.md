@@ -14,6 +14,33 @@
 
 ---
 
+## Part of the Human Motor Intelligence (HMI) Research Programme
+
+This research repository is part of the **Human Motor Intelligence (HMI)** programme, a coordinated research initiative focused on **Cross-Subject Biosignal Decoding, Generalization, and Reliable Intent-to-Action Systems**.
+
+HMI brings together six independent research studies (P1–P6), organized into three complementary research tracks:
+
+| Research Track | Focus | Studies |
+|---|---|---|
+| **Track I — sEMG-Based Motor Decoding** | Surface electromyography (sEMG), motor representation, and cross-subject decoding | P1–P3 |
+| **Track II — EEG and Multimodal Biosignal Decoding** | EEG-based decoding, multimodal biosignal analysis, and generalization across subjects | P4–P5 |
+| **Track III — Reliable Intent-to-Action Systems** | Reliability-oriented approaches connecting decoded intent with dependable action-level systems | P6 |
+
+### Programme Resources
+
+- **Programme Repository:** [Human Motor Intelligence — HMI](https://github.com/Qussai-BME/Human-Motor-Intelligence-Programme-)
+- **Programme DOI:** [10.5281/zenodo.24850757](https://doi.org/10.5281/zenodo.24850757)
+- **Programme Scope:** Cross-subject biosignal decoding, generalization, research reproducibility, and reliable intent-to-action systems.
+
+### Research Structure and Independence
+
+HMI provides a unified programme-level structure for research organization, study indexing, evidence governance, and cross-study scientific context. However, **P1–P6 remain independent research studies**, each retaining its own repository, methodology, datasets and data provenance, experimental protocols, implementation, results, publications, and study-specific persistent identifiers.
+
+Programme membership does not imply shared datasets, merged implementations, identical experimental protocols, or interchangeable results. Each study's scientific claims and reproducibility boundaries are defined by its own documented evidence.
+
+For the programme-wide research structure, study registry, and documentation, visit the [official HMI repository](https://github.com/Qussai-BME/Human-Motor-Intelligence-Programme-).
+
+
 ## Overview
 
 Most sEMG gesture-recognition studies report **within-subject** accuracy — a number that measures memorisation, not generalisation to a new, uncalibrated patient. This repository contains the complete pipeline, ablations, and pre-computed results for the first **simultaneous Leave-One-Subject-Out (LOSO)** benchmark of a 420-dimensional hand-crafted feature set across three NinaPro databases of escalating clinical difficulty:
