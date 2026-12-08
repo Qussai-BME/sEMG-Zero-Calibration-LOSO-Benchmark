@@ -8,6 +8,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21940345.svg)](https://doi.org/10.5281/zenodo.21940345)
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/qussai-bme/semg-zero-calibration-loso-benchmark?utm_source=readme&utm_medium=badge)
+
 **Maintainer:** Qussai Adlbi
 **Affiliations:** Al-Andalus University for Medical Sciences (Syria) · Pázmány Péter Catholic University (Budapest, Hungary)
 **Contact:** qussai.adlbi@au.edu.sy
