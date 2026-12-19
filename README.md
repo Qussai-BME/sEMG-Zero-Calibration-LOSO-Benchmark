@@ -14,6 +14,11 @@
 **Affiliations:** Al-Andalus University for Medical Sciences (Syria) · Pázmány Péter Catholic University (Budapest, Hungary)
 **Contact:** qussai.adlbi@au.edu.sy
 
+## Manuscript status
+
+A manuscript based on this repository has been submitted to a peer-reviewed journal (December 2026). Peer review has not concluded. This repository is the software and data record; the manuscript itself is not part of it.
+
+
 ---
 
 ## Part of the Human Motor Intelligence (HMI) Research Programme
